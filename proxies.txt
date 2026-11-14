@@ -1,0 +1,56 @@
+# ========================================================
+# PROXY LIST CONFIGURATION - FORMATS & EXAMPLES
+# ========================================================
+# Supported protocols: http, https, socks5, socks4
+#
+# Formats:
+# 1. IP:Port (defaults to http if scheme omitted in some setups, but specify scheme):
+#    http://IP:PORT
+#    socks5://IP:PORT
+#
+# 2. With Authentication:
+#    http://username:password@IP:PORT
+#    socks5://username:password@IP:PORT
+#
+# Lines starting with '#' are ignored.
+# Below are active proxy formats and rotational placeholders:
+# ========================================================
+
+# --- HTTP Proxies ---
+http://185.199.229.156:7492
+http://194.38.21.101:8080
+http://45.140.88.34:3128
+http://198.51.100.15:8888
+http://103.152.112.162:80
+http://195.201.34.12:3128
+http://51.158.111.242:8888
+http://185.228.193.95:8080
+http://167.172.105.10:3128
+http://104.248.63.15:8080
+
+# --- HTTPS / Secure Proxies ---
+https://142.93.138.203:8443
+https://138.68.60.227:8080
+https://159.203.61.169:3128
+https://165.227.222.184:8080
+https://178.62.204.145:3128
+
+# --- SOCKS5 Proxies ---
+socks5://188.166.216.12:1080
+socks5://64.225.8.117:9999
+socks5://159.89.206.161:1080
+socks5://134.209.29.120:1080
+socks5://167.99.168.251:1080
+socks5://165.22.96.222:9050
+socks5://157.245.223.14:1080
+socks5://138.68.186.248:1080
+socks5://104.248.88.192:1080
+socks5://178.62.83.178:1080
+
+# --- Authenticated Proxies (Residential / Datacenter Example Templates) ---
+http://user_proxy1:pass_secure2026@198.51.100.50:8000
+http://user_proxy2:pass_secure2026@198.51.100.51:8000
+socks5://premium_user:auth_token_99@203.0.113.88:1080
+socks5://residential_gw:secret_pass@203.0.113.89:1080
+http://corp_gateway:access_key_101@192.0.2.75:3128
+http://corp_gateway:access_key_102@192.0.2.76:3128
